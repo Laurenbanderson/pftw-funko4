@@ -1,0 +1,21 @@
+.formStyle {
+    margin: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-bottom: 50px;
+}
+
+.formTitle {
+    margin-left: 8px;
+}
+
+.form-group {
+    margin: 10px;
+}
+
+label {
+    margin-right: 8px;
+}
+
+.error {
+    color: red;
+  }

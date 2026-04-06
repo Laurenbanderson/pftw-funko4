@@ -1,0 +1,56 @@
+[
+    {
+        "funko": "Agent P",
+        "from": "Phineas & Ferb",
+        "number": "1627",
+        "released": "2025",
+        "onDisplay": true,
+        "image": "./agentP.png",
+        "id": "1"
+    },
+    {
+        "funko": "Holiday Groot",
+        "from": "Guardians of the Galaxy",
+        "number": "536",
+        "released": "2019",
+        "onDisplay": false,
+        "image": "./holidayGroot.png",
+        "id": "2"
+    },
+    {
+        "funko": "Yzma",
+        "from": "The Emperor's New Groove",
+        "number": "1032",
+        "released": "2021",
+        "onDisplay": false,
+        "image": "./yzma.png",
+        "id": "3"
+    },
+    {
+        "funko": "Alien",
+        "from": "Toy Story",
+        "number": "525",
+        "released": "2019",
+        "onDisplay": true,
+        "image": "./alien.png",
+        "id": "4"
+    },
+    {
+        "funko": "Alien in Claw",
+        "from": "Toy Story",
+        "number": "1595",
+        "released": "2025",
+        "onDisplay": true,
+        "image": "./alienClaw.png",
+        "id": "5"
+    },
+    {
+        "funko": "Alien remix as Randall",
+        "from": "Toy Story & Monsters INC.",
+        "number": "761",
+        "released": "2021",
+        "onDisplay": true,
+        "image": "./alienRandall.png",
+        "id": "6"
+    }
+]

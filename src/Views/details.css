@@ -1,0 +1,32 @@
+.Link {
+    background-color: rgb(2, 123, 83);
+    color: white;
+    padding: 6px;
+    border-radius: 8px;
+    margin: 8px;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.flexDetail {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.detailHeader {
+    text-align: left;
+}
+
+p {
+    font-size: 18px;
+}
+
+img {
+    width: 350px;
+}
